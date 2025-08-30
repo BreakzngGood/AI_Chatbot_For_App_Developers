@@ -1,0 +1,56 @@
+intent,label,text
+Search app by app name,0,Please help me search for the app [app name]!
+Search app by app name,0,I want to find an app called [app name]?
+Search app by app name,0,Do you have information on the app [app name]?
+Search app by app name,0,I want to search an app.
+Search app by app name,0,I want to find an app.
+Search app by app name,0,Please show me the details of the app [app name].
+Search app by app name,0,Can you tell me more about the app [app name]?
+Overview app market,1,Can you give me an overview of the app market?
+Overview app market,1,Can you provide insights into the current app market performance?
+Overview app market,1,Can you show me the current state of the app market?
+Overview app market,1,Overview the total app market.
+Overview app market,1,Summaries the total market.
+Overview app market,1,Give me a summary of the app market.
+Overview app market,1,What is the overall performance of the app market right now?
+Overview app market,1,The situation of total app market.
+Check review of app,2,Can you provide me with the user reviews for [app name]?
+Check review of app,2,Do people like the app [app name]?
+Check review of app,2,What is the general opinion on the app [app name]?
+Check review of app,2,Check review of an app.
+Check review of app,2,Find review of an app.
+Check review of app,2,How do people feel about the app [app name]?
+Check review of app,2,check user reviews about the app [app name]?
+Check review of app,2,I want to find user reviews of the app [app name]?
+Check review of app,2,I want to check reviews of app?
+Greeting,3,Hey there!
+Greeting,3,Good morning
+Greeting,3,Howdy!
+Farewell,4,Catch you later
+Farewell,4,Farewell
+Farewell,4,I am off now
+Search app by filter,5,Can you filter apps by their size and show the ones under 50MB?
+Search app by filter,5,Can you filter the apps by size and price?
+Search app by filter,5,Can you recommend an app by filter?
+Search app by filter,5,Can you recommend an app by size and installs?
+Search app by filter,5,Can you recommend an app by category and installs?
+Search app by filter,5,Can you search an app by category?
+Search app by filter,5,I want to search for apps in the [category] category?
+Search app by filter,5,Please show me apps with a size range between 1 and 10?
+Find user group,6,I want to find user group for my app.
+Find user group,6,What is the primary user group for fitness apps?
+Find user group,6,find the target user group.
+Find user group,6,I want to find target user group.
+Find user group,6,What is the primary user group for fitness apps?
+Find user group,6,I want to get information form target user group for my apps?
+Find user group,6,Description of target user group.
+Find user group,6,user group.
+Search app by description,7, I want to find an app using its description.
+Search app by description,7, search an app by its description.
+Search app by description,7, I want to search an app by its description.
+Search app by description,7, Use description to search for an app.
+Search app by description,7, Look up for an app by its description.
+Search app by description,7, Recommend me an app .
+Search app by description,7, Recommend me an app according to its description.
+Search app by description,7, Give me an app about.
+

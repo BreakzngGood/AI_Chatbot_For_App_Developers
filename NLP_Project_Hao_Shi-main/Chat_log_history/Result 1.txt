@@ -1,0 +1,343 @@
+Chatbot:Hello I am 'App - Developer Helper', I'am here to help you develop or improve your app by providing and analyzing app data.
+
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User:yes
+Chatbot:Thank you for your trust, the guidence will begin.
+Chatbot:In order to better help you develop your app, please let us know your experience in app development:
+
+Chatbot:1. new developer 
+2. experienced developer ( Developed one or more apps that are already in app store )
+
+User:1
+Chatbot:Which kind of app do you want to check or have developed? ('Android' / 'ios') 
+
+User:andriod
+Chatbot:I can not understand, please print 'Android' or 'ios'.
+
+User:android
+Chatbot:The first step in developing an app is to identify your target users 
+
+Chatbot:I'll categorise the app you envisage based on your description of the user group.
+
+Chatbot:Please briefly describe your target users:
+
+User:fps game player
+Chatbot:According to your description, your app may belong to GAME.
+The keywords of this category are: ['gaming', 'gamers', 'profile', 'games', 'shooters'].
+There are 1144 apps in this category, which accounts for 10.55 per cent of the total market.
+
+Chatbot:Do you want to check the full description of this category? ( yes or no )
+
+User:yes
+Chatbot:The description of this category is Based on the apps listed under the GAME category, the target users are likely to be individuals who are passionate about gaming, particularly those who enjoy action-packed, competitive, and immersive gaming experiences. These users are primarily engaged in first-person shooters (FPS), strategy games, and multiplayer online games. The profile is likely to attract younger audiences, especially teens and young adults, who are active gamers with a strong interest in gaming communities and competitive play..
+
+Chatbot:The rank according to the number of apps of is 2, which means your app may belong to one of the largest categories in the app store,
+You have accurately observed the mainstream app markets.
+
+Chatbot:The app with most installs in this category is Subway Surfers, and the app with highest rating is Crisis Action: 2018 NO.1 FPS
+
+Chatbot:Planning a proper size for your app is also a part to consider.
+
+Chatbot:What do you think is the best size for your app (MB)?
+
+User:32
+Chatbot:The max size of app in the category is over 100.0 MB,
+the minimun size of app is 0.116 MB,
+and the average size is 44.37 MB
+
+Chatbot:It can be a proper size for your app.
+
+Chatbot:A reasonable price strategy affects app ratings and downloads.
+While free apps dominate the market, paid apps still have many advantages of their own.
+
+Chatbot:What is your price prediction for your app ? ( If Free, input 0 )
+
+User:0
+Chatbot:The max price of app in the category is 17.99 dollar, and the average price is 0.25 dollar
+
+Chatbot:Your price choice is in line with the market mainstream, 92.74% app are free in this category.
+Meanwhile you need to think and create the profitability of the app like Advertised, paid version,subscription-based and Inside purchase options
+
+Chatbot:Next,predicting app's installs is also an important step in app developing.
+Intuitively, app Installs correlate with your app's profitability
+Carefully estimate your app download volume to ensure your budget yields a return.
+
+Chatbot:Predict your app's installs ?
+
+User:434343423
+Chatbot:The max installs of app in the category is over 1000000000.0 ,
+the minimun installs of app is 1.0 ,
+and the average installs is 30669601.76 
+
+Chatbot:It can be a proper prediction of installs for your app.
+This proves once again that you have a clear understanding of the current state of the app market.
+
+Chatbot:The last thing you may need to focus on is the rating.
+
+Chatbot:The max rating of app in the category is 5.0 ,
+the minimun rating of app is 1.0,
+and the average rating is 4.3 
+
+Chatbot:Set a target and Try to win over users with your app!
+
+Chatbot:Congratulations on completing the guide. I hope it helps you gain a preliminary understanding of the app market.
+
+Chatbot:You can always check the instructions by entering 'Instruction', which I highly recommend for the new users.
+
+Chatbot:Today' recommended apps are:
+Android apps: Poker Live! 3D Texas Hold'em, Text SMS, Adventure Quest World Mobile Quiz.
+Ios apps: Mystery Tales: Her Own Eyes HD - A Hidden Object Mystery (Full), Advent Magnificat Companion 2016, Merriam-Webster Dictionary.
+
+Chatbot:How can I help you today ?
+
+User:I want to search android app
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:Hotstar
+User:Hotstar
+Chatbot:Matched App List:
+
+Chatbot:Hotstar
+Chatbot:
+Does the list include the app you need?
+If yes, please enter the app's name. If no, please enter 'no'.
+
+User:Hotstar
+Chatbot:The app's category is ENTERTAINMENT,
+The app's rating is 4.3,
+The app's size is nan MB,
+The app's installs is 100000000.0,
+The app's price is 0.0 dollar.
+
+Chatbot:Would you like to view all the information about this app?
+
+User:yes
+Chatbot:All information of this app is as follows:
+{'category': 'ENTERTAINMENT', 'rating': 4.3, 'reviews': '4885646', 'size': nan, 'installs': 100000000.0, 'type': 'Free', 'price': 0.0, 'content rating': 'Teen', 'genres': 'Entertainment', 'last updated': 'August 3, 2018', 'current ver': 'Varies with device', 'android ver': 'Varies with device'}.
+
+Chatbot:My advice for you is to focus on evaluating four key metrics: Rating, Size, Installs, Price.
+
+Chatbot:Would you like to know how the app performs compared to similar products?
+
+User:yes
+Chatbot:Start from the category,This app belongs to ENTERTAINMENT.
+The keywords of this category are: ['apps', 'app', 'netflix', 'streaming', 'entertainment'].
+There are 149 apps in this category, which accounts for 1.37 per cent of the total market.
+
+Chatbot:Do you want to check the full description of this category? ( yes or no )
+
+User:np
+Chatbot:Sorry I can not understand, please input 'yes' or 'no'.
+
+Chatbot:Do you want to check the full description of this category? ( yes or no )
+
+User:no
+Chatbot:The rank according to the number of apps of is 22.
+
+Chatbot:The app with most installs in this category is Google Play Games, and the app with highest rating is Vudu Movies & TV
+
+Chatbot:The max size of app in the category is over 78.0 MB,
+the minimun size of app is 3.3 MB,
+and the average size is 21.85 MB
+
+Chatbot:The app's size is nan MB.
+
+Chatbot:It's a relatively lighter size app in this category.
+In fact, Most top rated apps are optimally sized between ~2MB to ~40MB.
+And Users also tend to prefer apps that are smaller in size.
+
+Chatbot:A reasonable price strategy affects app ratings and downloads.
+While free apps dominate the market, paid apps still have many advantages of their own.
+
+Chatbot:The max price of app in the category is 4.99 dollar, and the average price is 0.05 dollar
+
+Chatbot:The app's price is 0.0 dollar.
+
+Chatbot:The app's price choice is in line with the market mainstream, 98.66% app are free in this category.
+In fact,compared to paid apps, free apps generally have an advantage in terms of Installs and ratings.
+
+Chatbot:Next, Analysing app's installs is also an important step in app developing.
+Intuitively, app Installs correlate with the app's profitability
+For an app developer,carefully analyze and estimate his app download volume to ensure the budget yields a return.
+
+Chatbot:The max installs of app in the category is over 1000000000.0 ,
+the minimun installs of app is 10000.0 ,
+and the average installs is 19256107.38 
+
+Chatbot:The app's installs is 100000000.0.
+
+Chatbot:The app performs well in terms of Installs compared to similar products.
+And maybe you can find the reason by focusing on and analyzing its ratings and size.
+
+Chatbot:The last thing you may need to focus on is the rating.
+
+Chatbot:The max rating of app in the category is 4.7 ,
+the minimun rating of app is 3.0,
+and the average rating is 4.1 
+
+Chatbot:The app's rating is 4.3.
+
+Chatbot:The app performs well in terms of ratings compared to similar products.
+There are many factors that influence an app's rating,
+but I highly recommend you check and collect user reviews for analysis.
+
+Chatbot:You have tried the function of Search Android app by name, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:overview android market app
+Chatbot:The features of Android app market are:
+category, rating, reviews, size, installs, type, price, content rating, genres, last updated, current ver, android ver.
+
+Chatbot:Which kind of data do you want check?
+
+User:category
+Chatbot:The Category kind is Family, and it has 1972 apps.
+
+Chatbot:The Category kind is Game, and it has 1144 apps.
+
+Chatbot:The Category kind is Tools, and it has 843 apps.
+
+Chatbot:The Category kind is Medical, and it has 463 apps.
+
+Chatbot:The Category kind is Business, and it has 460 apps.
+
+Chatbot:The Category kind is Productivity, and it has 424 apps.
+
+Chatbot:The Category kind is Personalization, and it has 392 apps.
+
+Chatbot:The Category kind is Communication, and it has 387 apps.
+
+Chatbot:The Category kind is Sports, and it has 384 apps.
+
+Chatbot:The Category kind is Lifestyle, and it has 382 apps.
+
+Chatbot:For the consideration of time, I only display part of the data.
+Still, you can see the trend of the whole app market.
+
+Chatbot:You have tried the function of Overview Andorid market, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:search user review android
+Chatbot:First, I need to find the target app'name.
+
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:Hotstar
+User:Hotstar
+Chatbot:Matched App List:
+
+Chatbot:Hotstar
+Chatbot:
+Does the list include the app you need?
+If yes, please enter the app's name. If no, please enter 'no'.
+
+User:Hotstar
+Chatbot:I can offer you information about the Hotstar's reviews.
+
+Chatbot:This Hotstar has 40 reviews, and the average compund of it is 0.01818250000000001.
+The keywords from all reviews are ['kannadada', 'netflix', 'watchlist', 'tv', 'crashes'].
+
+Chatbot:The positive keywords are [['theaters', 'movies', 'student', 'work', 'rocking'], ['android', 'channel', 'install', 'open', 'working'], ['kannada', 'crashes', 'developer', 'open', 'selected']].
+The negative keywords are[['bugs', 'netflix', 'update', 'menu', 'mode'], ['update', 'hotstar', 'issue', 'version', 'annoying'], ['tamil', 'reality', 'boss', 'worst', 'channel']].
+
+Chatbot:The top 3 positive review is :
+Top 1 - Please make available latest movies everyone time go theaters watch! And make free also student much money spend! :) Otherwise absolutely rocking! Keep good work!,
+Top 2 - When install first time work nicely star sports channel also work last months work open channel open something written something went wrong working please help open this, really good Android thanks,
+Top 3 - Doesn't open all.. crashes time. So much hype created around playing kannada kotyadhipati along show, u guys even test it? It take answer selected finally says answer selected! What kind developer team u have! Have u ever pondered ober it?
+
+Chatbot:The top 3 negative review is :
+Top 1 - Very worst reality big boss 2 tamil show organized via channel... Throwing dust bin, throwing tea.. idiotic show... People dont see show,
+Top 2 - The annoying current update...because press home button device minimize still continue play movie..it's something weird...i what's problem yesterday update hotstar account premium version....so think might problem maybe problem current update...whatever...please rectify issue soon possible,
+Top 3 - A lot bugs. Doesnt show recent menu picure picture mode update. Horrible interface compared prime video netflix. Bad navigation different episodes. Sometimes automatically plays background even crossing picture picture mode.
+
+Chatbot:You have tried the function of Check Android app reviews, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:search android app by filters
+Chatbot:Okay, Let's start searching by filters.
+
+Chatbot:The category list is : ART_AND_DESIGN, AUTO_AND_VEHICLES, BEAUTY, BOOKS_AND_REFERENCE, BUSINESS, COMICS, COMMUNICATION, DATING, EDUCATION, ENTERTAINMENT, EVENTS, FINANCE, FOOD_AND_DRINK, HEALTH_AND_FITNESS, HOUSE_AND_HOME, LIBRARIES_AND_DEMO, LIFESTYLE, GAME, FAMILY, MEDICAL, SOCIAL, SHOPPING, PHOTOGRAPHY, SPORTS, TRAVEL_AND_LOCAL, TOOLS, PERSONALIZATION, PRODUCTIVITY, PARENTING, WEATHER, VIDEO_PLAYERS, NEWS_AND_MAGAZINES, MAPS_AND_NAVIGATION, 1.9.
+
+Chatbot:Please tell me the category of the app you searched or input 'skip'.
+
+User:BEAUTY
+Chatbot:The max size of Android app is 1000.0 MB,
+The minimun size of Android app is 0.0085 MB,
+The average size of Android app is 21.62 MB.
+
+Chatbot:Please tell me the range of the size (input 2 numbers) or input 'skip'.
+
+User:20 40
+Chatbot:The max Installs of Android app is 1000000000.0,
+The minimun Installs of Android app is 0.0 ,
+The average Installs of Android app is 15464338.88
+
+Chatbot:Please tell me the number of the installs which should be greater than or skip.
+
+User:400
+Chatbot:The app recommended for you is Beard Live Camera Photo Editor.
+
+Chatbot:You have tried the function of Search Android app by filters, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:search app description
+Chatbot:Please contain the 'Android' or 'Ios' to help us find the proper result for you.
+
+Chatbot:How can I help you today ?
+
+User:search ios app by app description
+Chatbot:Please give me the description of app:
+
+User:a woman like taking photos
+Chatbot:For a app about 'a woman like taking photos', I can recommend 'Immortal Love: Letter From The Past Collector's Edition - A Magical Hidden Object Game (Full)'.\ Here is a sample of the description:
+'Pay once, play forever! No in-app purchases!
+
+Imprisoned for a crime and sentenced to death, you have no memory of the event, or of the woman you’re accused of kidnapping. When a mysterious masked stranger breaks you free, you must find a way to defeat the man who jailed you, and save Angelica, the love of your life, from the clutches of a madman! 
+
+• RISK IT ALL FOR THE SAKE OF LOVE
+The woman you’ve supposedly kidnapped is none other than the future wife of the evil Count D’Morten. Can you save her before it’s too late, or will she suffer the same demise as all of the Count’s previous wives?
+
+• CAN YOU RESTORE YOUR LOST MEMORIES?
+Explore the dark corners of your mind through colorful hidden object scenes.
+	
+• USE YOUR MAGICAL AMULET TO REWIND TIME!
+This strange device holds the key to solving clever mini-games and brilliant puzzles.
+
+• JOURNEY TO ANOTHER WORLD IN THE BONUS GAME
+Save a loved one from calamity and enjoy additional Collector’s Edition exclusives including collectible Portraits, morphing objects, and more!
+
+*** Discover more from Big Fish! ***
+
+Check out our entire game library with our Big Fish Games app absolutely FREE here: http://bigfi.sh/BigFishGamesApp
+
+Sign up for our newsletter and never miss a new release or promotion again: http://bigfi.sh/iSplashNewsletter
+
+Big Fish is the leading global marketplace to discover and enjoy casual games. You can enjoy our virtually endless selection of games anytime, anywhere — on your PC, Mac, mobile phone, or tablet. Learn more at bigfishgames.com! 
+
+Become a fan on Facebook: http://www.facebook.com/BigFishGames
+
+Follow us on Twitter: http://bigfi.sh/BigFishTwitter'.
+I hope that helps! Try putting in a different prompt to get a recommendation for another app.
+
+Chatbot:You have tried the function of Search app by description, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:quit
+Chatbot:Thank you for experiencing this chatbot, Please rate this chatbot (1.0 - 5.0) :
+
+User:3.4
+Chatbot:Lastly, Please give your feedback on this chatbot:
+
+User:end this test
+Chatbot:Thank you for your patience, may this experience bring growth to us both!
+

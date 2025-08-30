@@ -1,0 +1,84 @@
+Chatbot:Hello I am 'App - Developer Helper', I'am here to help you develop or improve your app by providing and analyzing app data.
+
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User:no
+Chatbot:Okay, You can always check the instructions by entering 'Instruction', which I highly recommend for new users.
+
+Chatbot:Today' recommended apps are:
+Android apps: لعبة تقدر تربح DZ, Differential Equations Steps, Google Photos.
+Ios apps: Note Rush: Learn Music Sight Reading + Piano Notes, Model 15, Cubasis 2 - Mobile Music Creation System.
+
+Chatbot:How can I help you today ?
+
+User:overview ios app market
+Chatbot:The features of IOS app market are:
+id, track_name, size_bytes, currency, price, rating_count_tot, rating_count_ver, user_rating, user_rating_ver, ver, cont_rating, prime_genre, sup_devices.num, ipadSc_urls.num, lang.num, vpp_lic.
+
+Chatbot:Which kind of data do you want check?
+
+User:size_bytes
+Chatbot:The size_bytes kind is 31.2, and it has 4 apps.
+
+Chatbot:The size_bytes kind is 9.75, and it has 4 apps.
+
+Chatbot:The size_bytes kind is 40.07, and it has 4 apps.
+
+Chatbot:The size_bytes kind is 65.88, and it has 3 apps.
+
+Chatbot:The size_bytes kind is 100.55, and it has 3 apps.
+
+Chatbot:The size_bytes kind is 31.21, and it has 3 apps.
+
+Chatbot:The size_bytes kind is 153.73, and it has 3 apps.
+
+Chatbot:The size_bytes kind is 40.02, and it has 3 apps.
+
+Chatbot:The size_bytes kind is 98.6, and it has 3 apps.
+
+Chatbot:The size_bytes kind is 88.15, and it has 3 apps.
+
+Chatbot:For the consideration of time, I only display part of the data.
+Still, you can see the trend of the whole app market.
+
+Chatbot:You have tried the function of Overview Ios app market, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:i want to search ios app Solitaire by MobilityWare
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:Solitaire by MobilityWare
+Chatbot:Matched App List:
+
+Chatbot:Solitaire by MobilityWare, Spider Solitaire by MobilityWare, Spider Solitaire Free by MobilityWare
+Chatbot:
+Does the list include the app you need?
+If yes, please enter the app's name. If no, please enter 'no'.
+
+User:Solitaire by MobilityWare
+Chatbot:The app's category is Games,
+The app's rating is 4.5,
+The app's size is 47.32 MB,
+The app's price is 4.99 dollar.
+
+Chatbot:Would you like to view all the information about this app?
+
+User:no
+Chatbot:My advice for you is to focus on evaluating four key metrics: prime genre, user rating, size bytes, price.
+
+Chatbot:You have tried the function of Search Ios app, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:quit
+Chatbot:Thank you for experiencing this chatbot, Please rate this chatbot (1.0 - 5.0) :
+
+User:4
+Chatbot:Lastly, Please give your feedback on this chatbot:
+
+User:run
+Chatbot:Thank you for your patience, may this experience bring growth to us both!
+

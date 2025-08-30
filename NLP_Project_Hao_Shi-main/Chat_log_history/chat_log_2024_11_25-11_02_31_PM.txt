@@ -1,0 +1,100 @@
+Chatbot:Hello I am 'App - Developer Helper', I'am here to help you develop or improve your app by providing and analyzing app data.
+
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User: no
+Chatbot:Okay, You can always check the instructions by entering 'Instruction'.
+
+Chatbot:How can I help you today ?
+
+User: search an android app by size and install
+Chatbot:Okay, Let's start searching by filters.
+
+Chatbot:The max size of Android app is 1000.0 MB,
+The minimun size of Android app is 0.0085 MB,
+The average size of Android app is 21.62 MB.
+
+Chatbot:Please tell me the range of the size (input 2 numbers) or input 'skip'.
+
+Chatbot:The max Installs of Android app is 1000000000.0,
+The minimun Installs of Android app is 0.0 ,
+The average Installs of Android app is 15464338.88
+
+Chatbot:Please tell me the number of the installs which should be greater than or skip.
+
+Chatbot:The app recommended for you is Oraci¨®n CX.
+
+Chatbot:You have tried the function of Search Android app by filters, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User: search an android app by size and install
+Chatbot:Okay, Let's start searching by filters.
+
+Chatbot:The max size of Android app is 1000.0 MB,
+The minimun size of Android app is 0.0085 MB,
+The average size of Android app is 21.62 MB.
+
+Chatbot:Please tell me the range of the size (input 2 numbers) or input 'skip'.
+
+Chatbot:The max Installs of Android app is 1000000000.0,
+The minimun Installs of Android app is 0.0 ,
+The average Installs of Android app is 15464338.88
+
+Chatbot:Please tell me the number of the installs which should be greater than or skip.
+
+Chatbot:Your input is not a number.
+
+Chatbot:Please tell me the number of the installs which should be greater than or skip.
+
+Chatbot:No apps found matching the filter criteria.
+Chatbot:You have tried the function of Search Android app by filters, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User: user reviews android
+Chatbot:First, I need to find the target app'name.
+
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User: FlipaClip
+Chatbot:Matched App List:
+
+Chatbot:FlipaClip - Cartoon animation
+Chatbot:
+Does the list include the app you need?
+If yes, please enter the app's name. If no, please enter 'no'.
+
+Chatbot:I can offer you information about the FlipaClip - Cartoon animation's reviews.
+
+Chatbot:This FlipaClip - Cartoon animation has 40 reviews, and the average compund of it is 0.0911825.
+The keywords from all reviews are ['animation', 'animations', 'animating', 'drawing', 'draw'].
+
+Chatbot:The positive keywords are [['crashes', 'uninstalling', 'reinstalling', 'settings', 'layers'], ['95', 'draw', 'drawing', '100', 'f9r'], ['map', 'animation', 'app', 'lines', 'meme']].
+The negative keywords are[['nan'], ['nan'], ['nan']].
+
+Chatbot:The top 3 positive review is :
+Top 1 - I keep uninstalling reinstalling close always crashes. But wise good think lot features free like longer 6 second thing, many layers, onion settings. Other wise like,
+Top 2 - Okay 100% honest, I give 95. Why instead 100? Because time I drawing film sudden... let draw I confused still know fix hopefully bug fixed soon I finish project! Don't take guarantee th ing happen yeah favorite I could :) makes happy f9r th9se people interested give shot I think like :),
+Top 3 - This really easy use! I map parts, animation meme, ect. My problems are, cant make straight lines, cant effects find. And work guess im wrong good app! :>> <3. Good luck getting good masters app!
+
+Chatbot:The top 3 negative review is :
+Top 1 - nan,
+Top 2 - nan,
+Top 3 - nan
+
+Chatbot:You have tried the function of Check Android app reviews, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User: quit
+Chatbot:Thank you for experiencing this chatbot, Please rate this chatbot (1.0 - 5.0) :
+
+User: 3.4
+Chatbot:Lastly, Please give your feedback on this chatbot:
+
+User: test and test 
+Chatbot:Thank you for your patience, may this experience bring growth to us both!
+

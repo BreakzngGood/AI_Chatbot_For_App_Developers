@@ -1,0 +1,28 @@
+intent,label,text
+Search app by app name,0,I'm looking for an app called [app name]?
+Search app by app name,0,I want to know more about the app [app name]?
+Search app by app name,0,Do you have information on the app [app name]?
+Overview app market,1,What is the overall performance of the app market right now?
+Overview app market,1,How is the app market trending ?
+Overview app market,1,How has the app market evolved ?
+Check review of app,2,Can you show me the reviews for the [app name]?
+Check review of app,2,Can I see the reviews for [app name]?
+Check review of app,2,What do people think about [app name]?
+Greeting,3,Hello
+Greeting,3,Hi there!
+Greeting,3,Hey!
+Farewell,4,Goodbye
+Farewell,4,See you later
+Farewell,4,Bye!
+Search app by filter,5,Can you filter out apps that have a size below 20?
+Search app by filter,5,I’m looking for free apps by filters.
+Search app by filter,5,Can you show me apps with over 100000 installs?
+Search app by filter,5,Please filter apps that are in the [category].
+Find user group,6,Describe the target users for apps.
+Find user group,6,Show the information of target user group.
+Find user group,6,Give me the information according to user group.
+Search app by description,7, Describe an app.
+Search app by description,7, I'm looking for an app by its description.
+Search app by description,7, I want to search an app by its description.
+Search app by description,7, Can you give me an app by its description.
+Search app by description,7, Use description to find app.

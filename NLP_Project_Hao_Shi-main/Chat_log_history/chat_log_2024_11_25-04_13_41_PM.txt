@@ -1,0 +1,16 @@
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User: no
+Chatbot:Okay, You can always check the instructions by entering 'instruction'.
+
+Chatbot:How can I help you today ?
+
+User: bye
+Chatbot:Thank you for experiencing this chatbot, Please rate this chatbot (1.0 - 5.0) :
+
+User: 2
+Chatbot:Lastly, Please give your feedback on this chatbot:
+
+User: chtlog error
+Chatbot:Thank you for your patience, may this experience bring growth to us both!
+

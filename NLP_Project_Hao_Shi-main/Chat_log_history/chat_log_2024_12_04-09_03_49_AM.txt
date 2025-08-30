@@ -1,0 +1,87 @@
+Chatbot:Hello I am 'App - Developer Helper', I'am here to help you develop or improve your app by providing and analyzing app data.
+
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User:yes
+Chatbot:Thank you for your trust, the guidence will begin.
+Chatbot:In order to better help you develop your app, please let us know your experience in app development:
+
+Chatbot:1. new developer 
+2. experienced developer ( Developed one or more apps that are already in app store )
+
+User:2
+Chatbot:Which kind of app do you want to check or have developed? ('Android' / 'ios') 
+
+User:ios
+Chatbot:The iOS guidence is still under development,still you can use other functions of the chatbot to advance your app development.
+
+Chatbot:You can always check the instructions by entering 'Instruction',which I highly recommend for the new users.
+
+Chatbot:Today' recommended apps are:
+Android apps: Arab Halls - For Wedding & Events, Video Downloader for FB, 8 Ball Pool.
+Ios apps: Fantasy Forest Story: Land Before Dragons, Scanbot - Scanner App & Fax, Keep - 移动健身教练 自由运动场.
+
+Chatbot:How can I help you today ?
+
+User:overview ios app
+Chatbot:Sorry, seems I can not do that.
+Try to use other ask texts.
+
+Chatbot:How can I help you today ?
+
+User:overview ios app market
+Chatbot:The features of IOS app market are:
+id, track_name, size_bytes, currency, price, rating_count_tot, rating_count_ver, user_rating, user_rating_ver, ver, cont_rating, prime_genre, sup_devices.num, ipadSc_urls.num, lang.num, vpp_lic.
+
+Chatbot:Which kind of data do you want check?
+
+User:size_bytes
+Chatbot:The size_bytes kind is 0.0, and it has 7197 apps.
+
+Chatbot:You have tried the function of Overview Ios app market, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:overview ios market
+Chatbot:The features of IOS app market are:
+id, track_name, size_bytes, currency, price, rating_count_tot, rating_count_ver, user_rating, user_rating_ver, ver, cont_rating, prime_genre, sup_devices.num, ipadSc_urls.num, lang.num, vpp_lic.
+
+Chatbot:Which kind of data do you want check?
+
+User:price
+Chatbot:The price kind is 0.0, and it has 4056 apps.
+
+Chatbot:The price kind is 0.99, and it has 728 apps.
+
+Chatbot:The price kind is 2.99, and it has 683 apps.
+
+Chatbot:The price kind is 1.99, and it has 621 apps.
+
+Chatbot:The price kind is 4.99, and it has 394 apps.
+
+Chatbot:The price kind is 3.99, and it has 277 apps.
+
+Chatbot:The price kind is 6.99, and it has 166 apps.
+
+Chatbot:The price kind is 9.99, and it has 81 apps.
+
+Chatbot:The price kind is 5.99, and it has 52 apps.
+
+Chatbot:The price kind is 7.99, and it has 33 apps.
+
+Chatbot:For the consideration of time, I only display part of the data.
+Still, you can see the trend of the whole app market.
+
+Chatbot:You have tried the function of Overview Ios app market, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:quit
+Chatbot:Thank you for experiencing this chatbot, Please rate this chatbot (1.0 - 5.0) :
+
+User:2.4
+Chatbot:Lastly, Please give your feedback on this chatbot:
+
+User:ios
+Chatbot:Thank you for your patience, may this experience bring growth to us both!
+

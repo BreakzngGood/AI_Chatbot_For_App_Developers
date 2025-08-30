@@ -1,0 +1,110 @@
+Chatbot:Hello I am 'App - Developer Helper', I'am here to help you develop or improve your app by providing and analyzing app data.
+
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User:no
+Chatbot:Okay, You can always check the instructions by entering 'Instruction', which I highly recommend for new users.
+
+Chatbot:Today' recommended apps are:
+Android apps: CARS.bg, Star Wars™: Force Arena, CI 174 Gray Icon Pack.
+Ios apps: Traffic Racer, Griffin Simulator, BIG WIN Basketball.
+
+Chatbot:How can I help you today ?
+
+User:andriod user review
+Chatbot:Please contain the 'Android' or 'Ios' to help us find the proper result for you.
+
+Chatbot:How can I help you today ?
+
+User:android user review
+Chatbot:First, I need to find the target app'name.
+
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:
+User:
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:Hotstar
+User:Hotstar
+Chatbot:Matched App List:
+
+Chatbot:Hotstar
+Chatbot:
+Does the list include the app you need?
+If yes, please enter the app's name. If no, please enter 'no'.
+
+User:Hotstar
+Chatbot:I can offer you information about the Hotstar's reviews.
+
+Chatbot:This Hotstar has 40 reviews, and the average compund of it is 0.01818250000000001.
+The keywords from all reviews are ['kannadada', 'netflix', 'watchlist', 'tv', 'crashes'].
+
+Chatbot:The positive keywords are [['theaters', 'movies', 'student', 'work', 'rocking'], ['android', 'channel', 'install', 'open', 'working'], ['kannada', 'crashes', 'developer', 'open', 'selected']].
+The negative keywords are[['bugs', 'netflix', 'update', 'menu', 'mode'], ['update', 'hotstar', 'issue', 'version', 'annoying'], ['tamil', 'reality', 'boss', 'worst', 'channel']].
+
+Chatbot:The top 3 positive review is :
+Top 1 - Please make available latest movies everyone time go theaters watch! And make free also student much money spend! :) Otherwise absolutely rocking! Keep good work!,
+Top 2 - When install first time work nicely star sports channel also work last months work open channel open something written something went wrong working please help open this, really good Android thanks,
+Top 3 - Doesn't open all.. crashes time. So much hype created around playing kannada kotyadhipati along show, u guys even test it? It take answer selected finally says answer selected! What kind developer team u have! Have u ever pondered ober it?
+
+Chatbot:The top 3 negative review is :
+Top 1 - Very worst reality big boss 2 tamil show organized via channel... Throwing dust bin, throwing tea.. idiotic show... People dont see show,
+Top 2 - The annoying current update...because press home button device minimize still continue play movie..it's something weird...i what's problem yesterday update hotstar account premium version....so think might problem maybe problem current update...whatever...please rectify issue soon possible,
+Top 3 - A lot bugs. Doesnt show recent menu picure picture mode update. Horrible interface compared prime video netflix. Bad navigation different episodes. Sometimes automatically plays background even crossing picture picture mode.
+
+Chatbot:You have tried the function of Check Android app reviews, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:search ios app by description
+Chatbot:Please give me the description of app:
+
+User:woman like take photos and share with other people
+Chatbot:For a app about 'woman like take photos and share with other people', I can recommend 'Immortal Love: Letter From The Past Collector's Edition - A Magical Hidden Object Game (Full)'.\ Here is a sample of the description:
+'Pay once, play forever! No in-app purchases!
+
+Imprisoned for a crime and sentenced to death, you have no memory of the event, or of the woman you’re accused of kidnapping. When a mysterious masked stranger breaks you free, you must find a way to defeat the man who jailed you, and save Angelica, the love of your life, from the clutches of a madman! 
+
+• RISK IT ALL FOR THE SAKE OF LOVE
+The woman you’ve supposedly kidnapped is none other than the future wife of the evil Count D’Morten. Can you save her before it’s too late, or will she suffer the same demise as all of the Count’s previous wives?
+
+• CAN YOU RESTORE YOUR LOST MEMORIES?
+Explore the dark corners of your mind through colorful hidden object scenes.
+	
+• USE YOUR MAGICAL AMULET TO REWIND TIME!
+This strange device holds the key to solving clever mini-games and brilliant puzzles.
+
+• JOURNEY TO ANOTHER WORLD IN THE BONUS GAME
+Save a loved one from calamity and enjoy additional Collector’s Edition exclusives including collectible Portraits, morphing objects, and more!
+
+*** Discover more from Big Fish! ***
+
+Check out our entire game library with our Big Fish Games app absolutely FREE here: http://bigfi.sh/BigFishGamesApp
+
+Sign up for our newsletter and never miss a new release or promotion again: http://bigfi.sh/iSplashNewsletter
+
+Big Fish is the leading global marketplace to discover and enjoy casual games. You can enjoy our virtually endless selection of games anytime, anywhere — on your PC, Mac, mobile phone, or tablet. Learn more at bigfishgames.com! 
+
+Become a fan on Facebook: http://www.facebook.com/BigFishGames
+
+Follow us on Twitter: http://bigfi.sh/BigFishTwitter'.
+I hope that helps! Try putting in a different prompt to get a recommendation for another app.
+
+Chatbot:You have tried the function of Search app by description, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:quit
+Chatbot:Thank you for experiencing this chatbot, Please rate this chatbot (1.0 - 5.0) :
+
+User:4,2
+Chatbot:Lastly, Please give your feedback on this chatbot:
+
+User:haha
+Chatbot:Thank you for your patience, may this experience bring growth to us both!
+

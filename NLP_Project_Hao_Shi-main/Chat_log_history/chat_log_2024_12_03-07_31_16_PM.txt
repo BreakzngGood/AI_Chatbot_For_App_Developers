@@ -1,0 +1,103 @@
+Chatbot:Hello I am 'App - Developer Helper', I'am here to help you develop or improve your app by providing and analyzing app data.
+
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User:no
+Chatbot:Okay, You can always check the instructions by entering 'Instruction', which I highly recommend for new users.
+
+Chatbot:Today' recommended apps are:
+Android apps: BI-LO Rx, Freitas Auctioneer Official, Trivia Crack.
+Ios apps: Fairy Princess Fashion Design, Forks Over Knives - Healthy Recipes & Easy Meals, 8mm Vintage Camera.
+
+Chatbot:How can I help you today ?
+
+User:instruction
+Chatbot:For Android app:
+1. Search the app by name( e.g. I want to search an android app called [Appname] )
+2. Search the app by filter ( e.g. I want to search an android app by size and install )
+3. Search and analyze the app' user reviews( e.g. check android app user review )
+4. Overview the Android Market( e.g. I want to overview the android app market )
+5. Classifieds app based on the user targrt.( e.g. android user target )
+
+Chatbot:For Ios app:
+1. Search the app by name( e.g. I want to search an ios app called [Appname] )
+2. recommend app by app description ( e.g. I want to search an ios app by description  )
+3. Overview the IOS Market( e.g. I want to overview the ios app market )
+
+Chatbot:How can I help you today ?
+
+User:android user group
+Chatbot:Please briefly describe your target users:
+
+User:asdfasdf
+Chatbot:Start from the category,This app belongs to ART_AND_DESIGN.
+The keywords of this category are: ['art', 'artistic', 'apps', 'design', 'creative'].
+There are 65 apps in this category, which accounts for 0.60 per cent of the total market.
+
+Chatbot:Do you want to check the full description of this category? ( yes or no )
+
+User:no
+Chatbot:The rank according to the number of apps of is 29.
+
+Chatbot:The app with most installs in this category is Sketch - Draw & Paint, and the app with highest rating is I Creative Idea
+
+Chatbot:You have tried the function of Target user group of app, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:check android app user review 
+Chatbot:First, I need to find the target app'name.
+
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:no
+User:no
+Chatbot:I'am sorry that I did not help you.
+
+Chatbot:How can I help you today ?
+
+User:I want to search an android app called
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:no
+User:no
+Chatbot:I'am sorry that I did not help you.
+
+Chatbot:How can I help you today ?
+
+User:I want to search an ios app called
+Chatbot:I am sorry, maybe there is no app you search for.
+
+Chatbot:You can input the 'App_Name' again or input 'no' to quit.
+
+User:Google ¨C Search made just for mobile
+Chatbot:Matched App List:
+
+Chatbot:Google ¨C Search made just for mobile
+Chatbot:
+Does the list include the app you need?
+If yes, please enter the app's name. If no, please enter 'no'.
+
+User:Google ¨C Search made just for mobile
+Chatbot:The app's category is Utilities,
+The app's rating is 3.5,
+The app's size is 0.0 MB,
+The app's price is 0.0 dollar.
+
+Chatbot:Would you like to view all the information about this app?
+
+User:no
+Chatbot:My advice for you is to focus on evaluating four key metrics: prime genre, user rating, size bytes, price.
+
+Chatbot:You have tried the function of Search Ios app, you can continue or try some other functions.
+
+Chatbot:How can I help you today ?
+
+User:I want to search an ios app by description
+Chatbot:Please give me the description of app:
+
+User:sdsdfsdfsdfsdf

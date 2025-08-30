@@ -1,0 +1,86 @@
+Chatbot:Hello I am 'App - Developer Helper', I'am here to help you develop or improve your app by providing and analyzing app data.
+
+Chatbot:Do you need guidance on the use of App - developer helper? ( yes or no )
+
+User: yes
+Chatbot:Thank you for your trust, the guidence will begin.
+Chatbot:In order to better help you develop your app, please let us know your experience in app development:
+
+Chatbot:1. new developer 
+2. experienced developer ( Developed one or more apps that are already in app store )
+
+User: 2
+Chatbot:Which kind of app do you want to check or have developed? ('Android' / 'ios') 
+
+User: android
+Chatbot:For developers with existing apps, I will analyze your app based on current data and provide some suggestions.
+
+Chatbot:Please tell me the name of the app you have developed:
+
+User: Mcqueen Coloring pages
+Chatbot:Matched App List:
+
+Chatbot:Mcqueen Coloring pages, Mcqueen Coloring pages
+Chatbot:
+Does the list include the app you need?
+If yes, please enter the app's name. If no, please enter 'no'.
+
+Chatbot:The app's category is ART_AND_DESIGN,
+The app's rating is nan,
+The app's size is 7.0 MB,
+The app's installs is 100000.0,
+The app's price is 0.0 dollar.
+
+Chatbot:Would you like to view all the information about this app?
+
+User: yes
+Chatbot:All information of this app is as follows:
+{'category': 'ART_AND_DESIGN', 'rating': nan, 'reviews': '61', 'size': 7.0, 'installs': 100000.0, 'type': 'Free', 'price': 0.0, 'content rating': 'Everyone', 'genres': 'Art & Design;Action & Adventure', 'last updated': 'March 7, 2018', 'current ver': '1.0.0', 'android ver': '4.1 and up'}.
+
+Chatbot:My advice for you is to focus on evaluating four key metrics: Rating, Size, Installs, Price.
+
+Chatbot:Thank you, I have understood the current status of your app.
+I will do my best to provide suggestions for improving your app.
+
+Chatbot:Among apps in the same categories, the performance of your app is as follows:
+
+Chatbot:Install Rank is 37.0, Install percentage rank is first 56.92%.
+
+Chatbot:Rating Rank is nan, Rating percentage rank is first nan%.
+
+Chatbot:size Rank is 25.0, size percentage rank is first 38.46%.
+
+Chatbot:price Rank is 31.5, price percentage rank is first 48.46%.
+
+Chatbot:I noticed that App Installs don't have a big competitive advantage.
+For that the correlation between Installs and reviews is 0.63,
+ you should pay more attention to collect and analyze the content of reviews of your app.
+
+Chatbot:I noticed that App rate have a good competitive advantage.
+Still,you should pay more attention to collect and analyze the content of reviews of your app.
+Meanwhile,adjusting the size and payment policy may also help improve your rating.
+
+Chatbot:You app has a proper size,
+ Most top rated apps are optimally sized between ~2MB to ~40MB - neither too light nor too heavy.
+
+Chatbot:Your price choice is in line with the market mainstream, most apps are free in the market.
+Meanwhile you need to think and create the profitability of the app like Advertised, paid version,subscription-based and Inside purchase options
+
+Chatbot:As an app developer, user reviews are a crucial source of feedback.
+They help us understand users' needs, pain points, and their expectations for the app.
+
+Chatbot:Sorry,there is no reviews for this app.
+
+Chatbot:Now the guidence end, you can free to use the chatbot.
+ 
+Chatbot:How can I help you today ?
+
+User: quit
+Chatbot:Thank you for experiencing this chatbot, Please rate this chatbot (1.0 - 5.0) :
+
+User: 3,5
+Chatbot:Lastly, Please give your feedback on this chatbot:
+
+User: final test
+Chatbot:Thank you for your patience, may this experience bring growth to us both!
+
